@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeeCial - AI Companion for Socioemotional Awareness &amp; Navigation</title>
+    <meta name="description" content="SeeCial is a real-time AI companion for socioemotional awareness and navigation for visually impaired persons. Lightweight, affordable, and offline-first.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='28' y2='28'%3E%3Cstop offset='0%25' stop-color='%23a78bfa'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='14' cy='14' r='12' stroke='url(%23g)' stroke-width='2.5' fill='none'/%3E%3Ccircle cx='14' cy='14' r='5' fill='url(%23g)'/%3E%3Cpath d='M3 14C3 14 8 6 14 6C20 6 25 14 25 14C25 14 20 22 14 22C8 22 3 14 3 14Z' stroke='url(%23g)' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="SeeCial home">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="14" cy="14" r="12" stroke="url(#logoGrad)" stroke-width="2.5"/>
+                        <circle cx="14" cy="14" r="5" fill="url(#logoGrad)"/>
+                        <path d="M3 14C3 14 8 6 14 6C20 6 25 14 25 14C25 14 20 22 14 22C8 22 3 14 3 14Z" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="28" y2="28">
+                                <stop offset="0%" stop-color="#a78bfa"/>
+                                <stop offset="100%" stop-color="#06b6d4"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span>SeeCial</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#demo" class="nav-link">Demo</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#results" class="nav-link">Results</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero" role="banner">
+        <div class="hero-bg-effects">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Real-Time AI Companion
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Socioemotional</span>
+                <span class="title-line gradient-text">Awareness &amp; Navigation</span>
+                <span class="title-line">for the Visually Impaired</span>
+            </h1>
+            <p class="hero-description">
+                SeeCial is a lightweight, affordable wearable that clips onto standard glasses frames, combining real-time depth sensing with bone-conduction audio feedback to enhance navigation safety and social awareness - entirely offline.
+            </p>
+            <div class="hero-actions">
+                <a href="#about" class="btn btn-primary">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#how-it-works" class="btn btn-ghost">
+                    <i class="fas fa-play"></i>
+                    How It Works
+                </a>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric">
+                    <span class="metric-value">40%</span>
+                    <span class="metric-label">Fewer Collisions</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <span class="metric-value">65%</span>
+                    <span class="metric-label">Faster Navigation</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <span class="metric-value">100%</span>
+                    <span class="metric-label">Offline Operation</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <span class="metric-value">6-7h</span>
+                    <span class="metric-label">Battery Life</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emotion Detection Demo Section -->
+    <section id="demo" class="section demo-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Live Demo</span>
+                <h2 class="section-title">Emotion Detection via Webcam</h2>
+                <p class="section-subtitle">Experience SeeCial's socioemotional awareness in real-time. This demo uses Google Gemini Vision to analyze facial expressions through your webcam.</p>
+            </div>
+            <div class="demo-container glass-card">
+                <div class="demo-layout">
+                    <div class="demo-video-area">
+                        <div class="video-wrapper" id="videoWrapper">
+                            <video id="webcam" autoplay playsinline muted></video>
+                            <canvas id="captureCanvas" style="display:none;"></canvas>
+                            <div class="video-overlay" id="videoOverlay">
+                                <div class="video-placeholder">
+                                    <i class="fas fa-camera"></i>
+                                    <p>Click "Start Camera" to begin</p>
+                                </div>
+                            </div>
+                            <div class="video-status" id="videoStatus"></div>
+                        </div>
+                        <div class="demo-controls">
+                            <button class="btn btn-primary" id="startCameraBtn">
+                                <i class="fas fa-camera"></i>
+                                Start Camera
+                            </button>
+                            <button class="btn btn-ghost" id="analyzeBtn" disabled>
+                                <i class="fas fa-brain"></i>
+                                Analyze Emotion
+                            </button>
+                            <button class="btn btn-ghost" id="autoAnalyzeBtn" disabled>
+                                <i class="fas fa-sync-alt"></i>
+                                Auto-Analyze
+                            </button>
+                        </div>
+                    </div>
+                    <div class="demo-results-area">
+                        <div class="demo-results-panel">
+                            <h3>Analysis Results</h3>
+                            <div class="emotion-result" id="emotionResult">
+                                <div class="emotion-placeholder">
+                                    <i class="fas fa-face-smile"></i>
+                                    <p>Waiting for analysis...</p>
+                                </div>
+                            </div>
+                            <div class="emotion-wheel" id="emotionWheel">
+                                <h4>Plutchik's Emotion Wheel</h4>
+                                <div class="wheel-emotions">
+                                    <div class="wheel-emotion" data-emotion="joy">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-joy"></div></div>
+                                        <span class="emotion-label">Joy</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="trust">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-trust"></div></div>
+                                        <span class="emotion-label">Trust</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="surprise">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-surprise"></div></div>
+                                        <span class="emotion-label">Surprise</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="anticipation">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-anticipation"></div></div>
+                                        <span class="emotion-label">Anticipation</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="anger">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-anger"></div></div>
+                                        <span class="emotion-label">Anger</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="disgust">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-disgust"></div></div>
+                                        <span class="emotion-label">Disgust</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="sadness">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-sadness"></div></div>
+                                        <span class="emotion-label">Sadness</span>
+                                    </div>
+                                    <div class="wheel-emotion" data-emotion="boredom">
+                                        <div class="emotion-bar"><div class="emotion-fill" id="fill-boredom"></div></div>
+                                        <span class="emotion-label">Boredom</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="analysis-log" id="analysisLog">
+                                <h4>Analysis Log</h4>
+                                <div class="log-entries" id="logEntries"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>This demo uses Google Gemini's multimodal API for emotion analysis. Your webcam feed is sent directly to Google's API and is not stored. In the actual SeeCial device, all processing happens on-device for complete privacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Problem</span>
+                <h2 class="section-title">285 Million People Need Better Solutions</h2>
+                <p class="section-subtitle">Traditional aids detect ground-level obstacles but miss what matters most for independence and social connection.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h3>Navigation Gaps</h3>
+                    <p>White canes and guide dogs cannot detect obstacles above waist height or convey information about doors, stairs, or dynamic hazards in unfamiliar environments.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Social Isolation</h3>
+                    <p>Visually impaired individuals miss non-verbal cues like facial expressions, posture, and gestures - essential signals for social engagement and emotional understanding.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Accessibility Barriers</h3>
+                    <p>Existing electronic solutions rely on bulky headsets, continuous internet, or high-cost hardware, reducing adoption in low- and middle-income regions where the need is greatest.</p>
+                </div>
+            </div>
+            <div class="about-highlight glass-card">
+                <div class="highlight-content">
+                    <h3>Our Approach</h3>
+                    <p>SeeCial addresses these limitations through a lightweight wearable that clips onto standard glasses frames. By combining real-time depth sensing with bone-conduction feedback and offline operation, it enhances navigation safety and environmental understanding without increasing cost or complexity.</p>
+                </div>
+                <div class="highlight-author">
+                    <span class="author-name">Sanjay Adig</span>
+                    <span class="author-title">CHS, Indianapolis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Intelligent Assistive Technology</h2>
+                <p class="section-subtitle">A modular system combining depth sensing, computer vision, and natural audio feedback.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card feature-large">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>Real-Time Depth Sensing</h3>
+                    <p>Compact Time-of-Flight sensor (VL53L0X) measures object distance up to 3m. Distance data is encoded as intuitive audio signals - slower tones for distant objects, faster tones for close obstacles.</p>
+                    <div class="feature-tags">
+                        <span class="tag">LiDAR / ToF</span>
+                        <span class="tag">3m Range</span>
+                        <span class="tag">Low Latency</span>
+                    </div>
+                </div>
+                <div class="feature-card glass-card feature-large">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-headphones-alt"></i>
+                    </div>
+                    <h3>Bone-Conduction Audio</h3>
+                    <p>Preserves environmental hearing while delivering spatial audio cues. Users maintain awareness of ambient sounds critical for safe navigation while receiving obstacle guidance.</p>
+                    <div class="feature-tags">
+                        <span class="tag">Open-Ear</span>
+                        <span class="tag">Ambient Aware</span>
+                        <span class="tag">Directional</span>
+                    </div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Emotion Recognition</h3>
+                    <p>Analyzes facial expressions using Plutchik's wheel of emotions to communicate social context through haptic and audio signals.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>On-Device AI</h3>
+                    <p>YOLOv8 object detection runs entirely on-device. No cloud dependency, no latency, no privacy concerns.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-wifi-slash"></i>
+                    </div>
+                    <h3>Offline-First</h3>
+                    <p>All safety-critical functions operate without Wi-Fi or mobile data, ensuring reliability in any environment.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrap">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>OCR &amp; Text Reading</h3>
+                    <p>Reads printed text, labels, and warning signs aloud using on-device optical character recognition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section how-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Architecture</span>
+                <h2 class="section-title">How SeeCial Works</h2>
+                <p class="section-subtitle">A two-module glasses-mounted system with intelligent mode switching.</p>
+            </div>
+            <div class="process-flow">
+                <div class="process-step glass-card">
+                    <div class="step-num">01</div>
+                    <div class="step-icon"><i class="fas fa-shoe-prints"></i></div>
+                    <h3>Motion Detection</h3>
+                    <p>Core Motion detects when the user is walking. The camera activates only during movement, conserving battery life.</p>
+                </div>
+                <div class="process-connector">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/></svg>
+                </div>
+                <div class="process-step glass-card">
+                    <div class="step-num">02</div>
+                    <div class="step-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Depth &amp; Vision Analysis</h3>
+                    <p>ToF sensor measures distances while YOLOv8 identifies objects, doors, stairs, and people in real-time.</p>
+                </div>
+                <div class="process-connector">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/></svg>
+                </div>
+                <div class="process-step glass-card">
+                    <div class="step-num">03</div>
+                    <div class="step-icon"><i class="fas fa-brain"></i></div>
+                    <h3>On-Device Processing</h3>
+                    <p>ESP32 microcontroller processes depth data and converts it into audio and haptic cues with minimal latency.</p>
+                </div>
+                <div class="process-connector">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/></svg>
+                </div>
+                <div class="process-step glass-card">
+                    <div class="step-num">04</div>
+                    <div class="step-icon"><i class="fas fa-volume-up"></i></div>
+                    <h3>Multi-Modal Feedback</h3>
+                    <p>Bone-conduction audio for spatial guidance, haptic vibration for proximity alerts, and speech for social cues.</p>
+                </div>
+            </div>
+
+            <div class="architecture-detail">
+                <div class="arch-card glass-card">
+                    <h3>Sensing Module</h3>
+                    <p>Front-facing pod on glasses frame</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> VL53L0X Time-of-Flight sensor</li>
+                        <li><i class="fas fa-check"></i> Camera module (optional AI mode)</li>
+                        <li><i class="fas fa-check"></i> ESP32 microcontroller</li>
+                    </ul>
+                </div>
+                <div class="arch-card glass-card">
+                    <h3>Output Module</h3>
+                    <p>Rear-mounted pod for feedback</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Bone-conduction transducer</li>
+                        <li><i class="fas fa-check"></i> Coin vibration motor</li>
+                        <li><i class="fas fa-check"></i> Li-Po battery with USB-C charging</li>
+                    </ul>
+                </div>
+                <div class="arch-card glass-card">
+                    <h3>iOS Companion App</h3>
+                    <p>Calibration &amp; diagnostics only</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Core Motion for activity detection</li>
+                        <li><i class="fas fa-check"></i> Speech framework for conversations</li>
+                        <li><i class="fas fa-check"></i> Bluetooth configuration sync</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section results-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Validation</span>
+                <h2 class="section-title">Testing Results</h2>
+                <p class="section-subtitle">Controlled evaluation with 20 adults (aged 18-50) with partial or complete visual impairment, recruited from local rehabilitation centers.</p>
+            </div>
+            <div class="results-grid">
+                <div class="result-card glass-card">
+                    <div class="result-value gradient-text">40%</div>
+                    <div class="result-label">Reduction in Obstacle Collisions</div>
+                    <p class="result-desc">Average collision count decreased significantly when using SeeCial compared to unaided navigation.</p>
+                </div>
+                <div class="result-card glass-card">
+                    <div class="result-value gradient-text">65%</div>
+                    <div class="result-label">Improvement in Navigation Time</div>
+                    <p class="result-desc">Participants completed the 10m obstacle course substantially faster with the device.</p>
+                </div>
+                <div class="result-card glass-card">
+                    <div class="result-value gradient-text">100%</div>
+                    <div class="result-label">Course Completion Rate</div>
+                    <p class="result-desc">All 20 participants completed the course with SeeCial, compared to 14 out of 20 unaided.</p>
+                </div>
+                <div class="result-card glass-card">
+                    <div class="result-value gradient-text">90%</div>
+                    <div class="result-label">Comfort &amp; Clarity Rating</div>
+                    <p class="result-desc">Participants rated sound clarity and comfort as "good" or "very good." No loss of environmental awareness reported.</p>
+                </div>
+            </div>
+            <div class="results-detail glass-card">
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <h4>Test Protocol</h4>
+                        <p>Participants completed a 10m obstacle course containing chairs, doorways, and stairs under two conditions: unaided navigation and navigation using SeeCial. Performance metrics included collision count, time to completion, and self-reported comfort.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>Key Observations</h4>
+                        <p>Bone-conduction audio enabled anticipation of obstacles rather than sudden reactions. Observers noted smoother gait patterns, reduced hesitation, and increased confidence navigating stairs and overhead obstacles undetectable by white canes. Battery averaged 6-7 hours with zero device failures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section research-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Research</span>
+                <h2 class="section-title">Background &amp; Future Work</h2>
+                <p class="section-subtitle">Built on peer-reviewed research in assistive technology, computer vision, and accessible design.</p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card glass-card">
+                    <h3>Technology Stack</h3>
+                    <div class="tech-list">
+                        <div class="tech-item">
+                            <span class="tech-name">YOLOv8 (COCO)</span>
+                            <span class="tech-purpose">Object detection</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">VGG19 (FER2013)</span>
+                            <span class="tech-purpose">Emotion recognition</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">Core Motion</span>
+                            <span class="tech-purpose">Activity detection</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">ESP32</span>
+                            <span class="tech-purpose">Edge processing</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">VL53L0X ToF</span>
+                            <span class="tech-purpose">Depth sensing</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">TF-Luna LiDAR</span>
+                            <span class="tech-purpose">Distance measurement</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="research-card glass-card">
+                    <h3>Future Roadmap</h3>
+                    <div class="roadmap-list">
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>Text-to-Speech OCR for printed text and signage</span>
+                        </div>
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>Voice command input via onboard microphone</span>
+                        </div>
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>Indoor navigation with Bluetooth / GSM beacons</span>
+                        </div>
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>Refined audio encoding strategies</span>
+                        </div>
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>Extended battery efficiency optimization</span>
+                        </div>
+                        <div class="roadmap-item">
+                            <div class="roadmap-status planned"></div>
+                            <span>AI chatbot trained on user preferences</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="references-section glass-card">
+                <h3>Selected References</h3>
+                <div class="references-grid">
+                    <div class="reference-item">
+                        <span class="ref-num">1</span>
+                        <p>World Health Organization. (2023). Blindness and vision impairment. WHO Fact Sheets.</p>
+                    </div>
+                    <div class="reference-item">
+                        <span class="ref-num">2</span>
+                        <p>Maryland Today. (2023). Blind people struggle with nonverbal cues - a UMD-Cornell AI project could help.</p>
+                    </div>
+                    <div class="reference-item">
+                        <span class="ref-num">3</span>
+                        <p>IEEE. A Navigation System for Guiding Blind People in Indoor and Outdoor Environments.</p>
+                    </div>
+                    <div class="reference-item">
+                        <span class="ref-num">4</span>
+                        <p>TechXplore. (2025). Wearable AI helps people with vision impairment navigate safely.</p>
+                    </div>
+                    <div class="reference-item">
+                        <span class="ref-num">5</span>
+                        <p>PubMed Central. (2022). Effective non-verbal communication without vision. PMC9570831.</p>
+                    </div>
+                    <div class="reference-item">
+                        <span class="ref-num">6</span>
+                        <p>University of Florida, ECE Focus. (2024). Adaptive depth sensing for assistive navigation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-card glass-card">
+                <div class="cta-content">
+                    <h2>Affordable. Modular. Offline-First.</h2>
+                    <p>SeeCial's frugal build and modular design make it viable for wide-scale use in developing countries, extending assistive technology to regions where cost and connectivity limit access.</p>
+                    <div class="cta-actions">
+                        <a href="#about" class="btn btn-primary">
+                            Explore the Research
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#research" class="btn btn-ghost">
+                            View References
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="14" cy="14" r="12" stroke="url(#footerGrad)" stroke-width="2.5"/>
+                                <circle cx="14" cy="14" r="5" fill="url(#footerGrad)"/>
+                                <path d="M3 14C3 14 8 6 14 6C20 6 25 14 25 14C25 14 20 22 14 22C8 22 3 14 3 14Z" stroke="url(#footerGrad)" stroke-width="2" fill="none"/>
+                                <defs>
+                                    <linearGradient id="footerGrad" x1="0" y1="0" x2="28" y2="28">
+                                        <stop offset="0%" stop-color="#a78bfa"/>
+                                        <stop offset="100%" stop-color="#06b6d4"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span>SeeCial</span>
+                    </div>
+                    <p class="footer-desc">A Real-Time AI Companion for Socioemotional Awareness and Navigation for Visually Impaired Persons.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#results">Results</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Research</h4>
+                        <ul>
+                            <li><a href="#research">Technology</a></li>
+                            <li><a href="#research">Roadmap</a></li>
+                            <li><a href="#research">References</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keywords</h4>
+                        <ul>
+                            <li>Assistive Technology</li>
+                            <li>Vision AI</li>
+                            <li>Emotional Blindness</li>
+                            <li>Navigation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SeeCial. Sanjay Adig, CHS, Indianapolis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
